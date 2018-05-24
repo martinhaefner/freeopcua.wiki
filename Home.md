@@ -20,7 +20,7 @@ Get the cmake binary package from e.g. at https://cmake.org/download/
 
 The most troublesome work is to setup boost correctly. I needed to set the following variables: `BOOST_ROOT`, `BOOST_INCLUDEDIR`, `BOOST_LIBRARYDIR`, `Boost_COMPILER`, `Boost_USE_STATIC_RUNTIME` and `Boost_USE_STATIC_LIBS`.
 
-Furthermore, you may switch the server part of the library off - I never tested this since I use the open62541 server. Also, I switched encrypted password login off, as well as the generation of python bindings.
+Furthermore, you may switch the server part of the library off - I never tested this since I use the [open62541](https://github.com/martinhaefner/open62541/) server. Also, I switched encrypted password login off, as well as the generation of python bindings.
 
 The following batch file would do the job:
 
