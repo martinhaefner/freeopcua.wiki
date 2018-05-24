@@ -31,3 +31,17 @@ The following batch file would do the job:
      `-DBoost_COMPILER="-vc141" ^`
      `-DBoost_USE_STATIC_RUNTIME=OFF ^`
      `-DBoost_USE_STATIC_LIBS=ON
+
+Now, create a directory named `build` within the `freeopcua` source directory and call the batch script.
+
+    cd freeopcua
+    mkdir build
+    cd build
+    ../build.bat
+
+Once the cmake setup process finishes successfully, you can start the build with 
+
+    cmake --build .
+
+Good luck!
+    
