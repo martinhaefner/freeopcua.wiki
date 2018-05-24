@@ -24,10 +24,10 @@ Furthermore, you may switch the server part of the library off - I never tested 
 
 The following batch file would do the job:
 
-`cmake .. -DBUILD_SERVER=OFF -DSSL_SUPPORT_MBEDTLS=OFF -DBUILD_PYTHON=OFF -DBUILD_SHARED_LIBS=OFF ^`
- `-DBOOST_ROOT=c:\local\boost_1_67_0 ^`
- `-DBOOST_INCLUDEDIR=c:\local\boost_1_67_0  ^`
- `-DBOOST_LIBRARYDIR=c:\local\boost_1_67_0\lib64-msvc-14.1 ^`
- `-DBoost_COMPILER="-vc141" ^`
- `-DBoost_USE_STATIC_RUNTIME=OFF ^`
- `-DBoost_USE_STATIC_LIBS=ON`
+    cmake .. -DBUILD_SERVER=OFF -DSSL_SUPPORT_MBEDTLS=OFF -DBUILD_PYTHON=OFF -DBUILD_SHARED_LIBS=OFF ^`
+     `-DBOOST_ROOT=c:\local\boost_1_67_0 ^`
+     `-DBOOST_INCLUDEDIR=c:\local\boost_1_67_0  ^`
+     `-DBOOST_LIBRARYDIR=c:\local\boost_1_67_0\lib64-msvc-14.1 ^`
+     `-DBoost_COMPILER="-vc141" ^`
+     `-DBoost_USE_STATIC_RUNTIME=OFF ^`
+     `-DBoost_USE_STATIC_LIBS=ON
